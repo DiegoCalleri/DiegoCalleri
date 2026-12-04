@@ -44,9 +44,3 @@
 </div>
 
 ---
-
-<div id="codewars" align="center">
-
-  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=denisamirov&layout=compact)](https://github.com/denisamirov/github-readme-stats)
-
-</div>
